@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|c:\\users\\sarah\\source\\repos\\die b\u00FCcherei\\die b\u00FCcherei\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|solutionrelative:die b\u00FCcherei\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|c:\\users\\sarah\\source\\repos\\die b\u00FCcherei\\die b\u00FCcherei\\verzeichnis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|solutionrelative:die b\u00FCcherei\\verzeichnis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|c:\\users\\sarah\\source\\repos\\die b\u00FCcherei\\die b\u00FCcherei\\kunde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|solutionrelative:die b\u00FCcherei\\kunde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|c:\\users\\sarah\\source\\repos\\die b\u00FCcherei\\die b\u00FCcherei\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|solutionrelative:die b\u00FCcherei\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|c:\\users\\sarah\\source\\repos\\die b\u00FCcherei\\die b\u00FCcherei\\video.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|solutionrelative:die b\u00FCcherei\\video.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|c:\\users\\sarah\\source\\repos\\die b\u00FCcherei\\die b\u00FCcherei\\software.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|solutionrelative:die b\u00FCcherei\\software.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|c:\\users\\sarah\\source\\repos\\die b\u00FCcherei\\die b\u00FCcherei\\buch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|solutionrelative:die b\u00FCcherei\\buch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|c:\\users\\sarah\\source\\repos\\die b\u00FCcherei\\die b\u00FCcherei\\medium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1FDA5E-AA01-4198-850D-2FF8CAB964DA}|Die B\u00FCcherei\\Die B\u00FCcherei.csproj|solutionrelative:die b\u00FCcherei\\medium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Person.cs",
+              "RelativeDocumentMoniker": "Die B\u00FCcherei\\Person.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Person.cs",
+              "RelativeToolTip": "Die B\u00FCcherei\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:49:16.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Buch.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Buch.cs",
+              "RelativeDocumentMoniker": "Die B\u00FCcherei\\Buch.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Buch.cs",
+              "RelativeToolTip": "Die B\u00FCcherei\\Buch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:48:20.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Software.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Software.cs",
+              "RelativeDocumentMoniker": "Die B\u00FCcherei\\Software.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Software.cs",
+              "RelativeToolTip": "Die B\u00FCcherei\\Software.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:48:01.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Video.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Video.cs",
+              "RelativeDocumentMoniker": "Die B\u00FCcherei\\Video.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Video.cs",
+              "RelativeToolTip": "Die B\u00FCcherei\\Video.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:47:36.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Kunde.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Kunde.cs",
+              "RelativeDocumentMoniker": "Die B\u00FCcherei\\Kunde.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Kunde.cs",
+              "RelativeToolTip": "Die B\u00FCcherei\\Kunde.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:48:58.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Verzeichnis.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Verzeichnis.cs",
+              "RelativeDocumentMoniker": "Die B\u00FCcherei\\Verzeichnis.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Verzeichnis.cs",
+              "RelativeToolTip": "Die B\u00FCcherei\\Verzeichnis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:47:04.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Program.cs",
+              "RelativeDocumentMoniker": "Die B\u00FCcherei\\Program.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Program.cs",
+              "RelativeToolTip": "Die B\u00FCcherei\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:42:23.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Medium.cs",
+              "DocumentMoniker": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Medium.cs",
+              "RelativeDocumentMoniker": "Die B\u00FCcherei\\Medium.cs",
+              "ToolTip": "C:\\Users\\sarah\\Source\\Repos\\Die B\u00FCcherei\\Die B\u00FCcherei\\Medium.cs",
+              "RelativeToolTip": "Die B\u00FCcherei\\Medium.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T10:48:40.877Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
